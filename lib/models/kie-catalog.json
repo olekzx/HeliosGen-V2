@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-01T22:01:02.790Z",
+  "generatedAt": "2026-12-03T03:14:42.879Z",
   "models": [
     {
       "id": "elevenlabs-v4",
@@ -12596,7 +12596,7 @@
         "Image to Video",
         "Video to Video"
       ],
-      "description": "Wan 2.6 is Alibaba’s latest AI video model, offering affordable multi-shot 1080p generation with stable characters and synchronized native audio. Through the Wan 2.6 API—including T2V, I2V, and reference-guided modes—you can create up to 15-second cinematic videos with improved motion logic, consistent visuals, and production-ready quality.",
+      "description": "Wan 2.6 is Alibaba’s multi-shot AI video model for 720p and 1080p generation with stable characters and synchronized native audio. Through the Wan 2.6 API—including text-to-video, image-to-video, and video-to-video modes—you can generate 5 to 15-second cinematic clips.",
       "coverLink": "https://static.aiquickdraw.com/tools/example/1765957599010_59zbAK7u.mp4",
       "schema": {
         "type": "object",
@@ -14968,7 +14968,7 @@
         "Text to Video",
         "Image to Video"
       ],
-      "description": "Google Veo 3 is a next-generation AI video generation model developed by Google DeepMind. It supports both text-to-video and image-to-video creation, producing high-fidelity, cinematic visuals with advanced scene understanding and natural motion simulation. Through Kie.ai, users can access Veo 3 Fast for rapid, cost-efficient workflows or Veo 3 Quality for premium output, all with transparent pricing and stable infrastructure.",
+      "description": "Google Veo 3 is an AI video generation model from Google DeepMind that generates 8-second text-to-video and image-to-video clips with synchronized audio. On Kie.ai, you can choose Lite, Fast, or Quality mode across 16:9 and 9:16 aspect ratios with pay-as-you-go credit pricing.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760432731471jt448wny.mp4",
       "schema": {
         "type": "object",
@@ -15204,7 +15204,7 @@
         "Text to Image",
         "Image to Image"
       ],
-      "description": "The GPT-Image-1 model, also known as ChatGPT 4o Image, is OpenAI’s latest AI image generation model. It understands both text and visual context, allowing developers to create and edit images with remarkable accuracy. Unlike traditional diffusion models, GPT-Image-1 follows instructions precisely, supports consistent styles, and renders legible text — making it ideal for applications in design, marketing, and creative automation.",
+      "description": "The 4o Image API, powered by OpenAI’s GPT-Image-1 multimodal image model, generates and edits images from text prompts and up to 5 reference URLs with accurate text rendering and style consistency.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/17604329349269y2j98mv.png",
       "schema": {
         "type": "object",
@@ -18378,7 +18378,7 @@
       "taskType": [
         "Text to Image"
       ],
-      "description": "Seedream 3.0 API is ByteDance’s latest text-to-image API, built for native 2K resolution, faster generation, and precise bilingual text rendering. Compared to Seedream 2.0, the Seedream v3 API delivers higher fidelity, cinematic aesthetics, and designer-level typography.",
+      "description": "Seedream 3.0 API provides ByteDance’s Seedream v3 text-to-image model for bilingual English–Chinese typography, photorealistic portraits, and fast, low-cost WebP generation.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/17604336223654bm85hvx.png",
       "schema": {
         "type": "object",
@@ -19993,7 +19993,7 @@
         "Text to Image",
         "Image to Image"
       ],
-      "description": "Ideogram V3 API is the latest generation of Ideogram’s image generation model, offering text-to-image, image editing, reframing, and remixing with improved consistency and creative control.",
+      "description": "Ideogram V3 API offers Ideogram’s 3.0 image generation model for text-to-image, mask-based image editing, and remixing with accurate text rendering and style control.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760434993367qdfpwl8y.webp",
       "schema": {
         "type": "object",
