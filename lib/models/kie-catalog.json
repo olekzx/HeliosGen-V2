@@ -1,7 +1,197 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-03T03:14:42.879Z",
+  "generatedAt": "2026-12-04T04:52:33.273Z",
   "models": [
+    {
+      "id": "music-api",
+      "model": "music-api",
+      "name": "Music API",
+      "provider": "Other",
+      "modality": "image",
+      "taskType": [
+        "Text to Music"
+      ],
+      "description": "Kie.ai Music API is a unified AI music API that uses POST /api/v1/jobs/createTask to generate vocal and instrumental songs with V6, V6_MINI, and V6_WILD, plus lyrics, covers, extensions, 2- to 12-stem separation, WAV conversion, MIDI, and MP4 music videos.",
+      "coverLink": "https://static.aiquickdraw.com/kie-model-pages/music-api/music-api-cover.webp",
+      "schema": {
+        "type": "object",
+        "required": [
+          "prompt"
+        ],
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "Image generation prompt",
+            "maxLength": 20000
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "description": "Aspect ratio",
+            "enum": [
+              "1:1",
+              "16:9",
+              "9:16",
+              "4:3",
+              "3:4",
+              "2:3",
+              "3:2",
+              "21:9"
+            ],
+            "default": "1:1"
+          },
+          "quality": {
+            "type": "string",
+            "description": "Quality setting",
+            "enum": [
+              "1k",
+              "2k",
+              "4k"
+            ],
+            "default": "2k"
+          },
+          "image_input": {
+            "type": "array",
+            "description": "Reference image URLs",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "maxItems": 8
+          },
+          "negative_prompt": {
+            "type": "string",
+            "description": "Negative prompt to exclude unwanted elements",
+            "maxLength": 2000
+          },
+          "seed": {
+            "type": "integer",
+            "description": "Random seed"
+          }
+        }
+      },
+      "handles": [
+        {
+          "key": "image_input",
+          "type": "image",
+          "title": "Image Input",
+          "description": "Reference image URLs",
+          "required": false,
+          "isArray": true,
+          "maxCount": 8
+        }
+      ],
+      "parameters": [
+        {
+          "key": "prompt",
+          "type": "string",
+          "control": "textarea",
+          "title": "Prompt",
+          "description": "Image generation prompt",
+          "required": true,
+          "step": 0.1,
+          "maxLength": 20000
+        },
+        {
+          "key": "aspect_ratio",
+          "type": "string",
+          "control": "dropdown",
+          "title": "Aspect Ratio",
+          "description": "Aspect ratio",
+          "required": false,
+          "default": "1:1",
+          "enum": [
+            {
+              "label": "1:1",
+              "value": "1:1"
+            },
+            {
+              "label": "16:9",
+              "value": "16:9"
+            },
+            {
+              "label": "9:16",
+              "value": "9:16"
+            },
+            {
+              "label": "4:3",
+              "value": "4:3"
+            },
+            {
+              "label": "3:4",
+              "value": "3:4"
+            },
+            {
+              "label": "2:3",
+              "value": "2:3"
+            },
+            {
+              "label": "3:2",
+              "value": "3:2"
+            },
+            {
+              "label": "21:9",
+              "value": "21:9"
+            }
+          ],
+          "step": 0.1
+        },
+        {
+          "key": "quality",
+          "type": "string",
+          "control": "dropdown",
+          "title": "Quality",
+          "description": "Quality setting",
+          "required": false,
+          "default": "2k",
+          "enum": [
+            {
+              "label": "1k",
+              "value": "1k"
+            },
+            {
+              "label": "2k",
+              "value": "2k"
+            },
+            {
+              "label": "4k",
+              "value": "4k"
+            }
+          ],
+          "step": 0.1
+        },
+        {
+          "key": "negative_prompt",
+          "type": "string",
+          "control": "textarea",
+          "title": "Negative Prompt",
+          "description": "Negative prompt to exclude unwanted elements",
+          "required": false,
+          "step": 0.1,
+          "maxLength": 2000
+        },
+        {
+          "key": "seed",
+          "type": "integer",
+          "control": "number",
+          "title": "Seed",
+          "description": "Random seed",
+          "required": false,
+          "step": 1
+        }
+      ],
+      "aspectRatioKey": "aspect_ratio",
+      "defaultAspectRatio": "1:1",
+      "ratios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "2:3",
+        "3:2",
+        "21:9"
+      ]
+    },
     {
       "id": "elevenlabs-v4",
       "model": "elevenlabs-v4",
@@ -8896,7 +9086,7 @@
       "taskType": [
         "Lip Sync"
       ],
-      "description": "Make every frame speak your language — Volcengine Lip Sync API delivers pixel-perfect video-to-video lip sync and AI dubbing in minutes.",
+      "description": "Synchronize speaker lip movements in your uploaded 360p–1080p MP4 or MOV video to a supplied vocal audio track via POST /api/v1/jobs/createTask at 8 credits ($0.04) per second.",
       "coverLink": "https://static.aiquickdraw.com/aa/kie-maket/1781657706996_r4GY3UUZ.png",
       "schema": {
         "type": "object",
@@ -14496,7 +14686,7 @@
         "Text to Video",
         "Image to Video"
       ],
-      "description": "Hailuo 2.3 is MiniMax’s high-fidelity AI video generation model designed to create realistic motion, expressive characters, and cinematic visuals. It supports both text-to-video and image-to-video, handling complex movements, lighting changes, and detailed facial expressions with stability and consistency. ",
+      "description": "With MiniMax Hailuo 2.3 on Kie.ai, you can animate a source image using either hailuo/2-3-image-to-video-standard or hailuo/2-3-image-to-video-pro via POST /api/v1/jobs/createTask.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/17617485899096l3kaqw8.mp4",
       "schema": {
         "type": "object",
@@ -18942,196 +19132,6 @@
       ]
     },
     {
-      "id": "suno-api",
-      "model": "suno-api",
-      "name": "Suno API",
-      "provider": "Suno",
-      "modality": "image",
-      "taskType": [
-        "Text to Music"
-      ],
-      "description": "Kie AI Music API is an AI music-generation model that converts text prompts into full vocal and instrumental tracks with natural dynamics and coherent musical progression, and it currently supports the V6, V6 Mini, and V6 Wild models.",
-      "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760433549799kz5yzjvx.png",
-      "schema": {
-        "type": "object",
-        "required": [
-          "prompt"
-        ],
-        "properties": {
-          "prompt": {
-            "type": "string",
-            "description": "Image generation prompt",
-            "maxLength": 20000
-          },
-          "aspect_ratio": {
-            "type": "string",
-            "description": "Aspect ratio",
-            "enum": [
-              "1:1",
-              "16:9",
-              "9:16",
-              "4:3",
-              "3:4",
-              "2:3",
-              "3:2",
-              "21:9"
-            ],
-            "default": "1:1"
-          },
-          "quality": {
-            "type": "string",
-            "description": "Quality setting",
-            "enum": [
-              "1k",
-              "2k",
-              "4k"
-            ],
-            "default": "2k"
-          },
-          "image_input": {
-            "type": "array",
-            "description": "Reference image URLs",
-            "items": {
-              "type": "string",
-              "format": "uri"
-            },
-            "maxItems": 8
-          },
-          "negative_prompt": {
-            "type": "string",
-            "description": "Negative prompt to exclude unwanted elements",
-            "maxLength": 2000
-          },
-          "seed": {
-            "type": "integer",
-            "description": "Random seed"
-          }
-        }
-      },
-      "handles": [
-        {
-          "key": "image_input",
-          "type": "image",
-          "title": "Image Input",
-          "description": "Reference image URLs",
-          "required": false,
-          "isArray": true,
-          "maxCount": 8
-        }
-      ],
-      "parameters": [
-        {
-          "key": "prompt",
-          "type": "string",
-          "control": "textarea",
-          "title": "Prompt",
-          "description": "Image generation prompt",
-          "required": true,
-          "step": 0.1,
-          "maxLength": 20000
-        },
-        {
-          "key": "aspect_ratio",
-          "type": "string",
-          "control": "dropdown",
-          "title": "Aspect Ratio",
-          "description": "Aspect ratio",
-          "required": false,
-          "default": "1:1",
-          "enum": [
-            {
-              "label": "1:1",
-              "value": "1:1"
-            },
-            {
-              "label": "16:9",
-              "value": "16:9"
-            },
-            {
-              "label": "9:16",
-              "value": "9:16"
-            },
-            {
-              "label": "4:3",
-              "value": "4:3"
-            },
-            {
-              "label": "3:4",
-              "value": "3:4"
-            },
-            {
-              "label": "2:3",
-              "value": "2:3"
-            },
-            {
-              "label": "3:2",
-              "value": "3:2"
-            },
-            {
-              "label": "21:9",
-              "value": "21:9"
-            }
-          ],
-          "step": 0.1
-        },
-        {
-          "key": "quality",
-          "type": "string",
-          "control": "dropdown",
-          "title": "Quality",
-          "description": "Quality setting",
-          "required": false,
-          "default": "2k",
-          "enum": [
-            {
-              "label": "1k",
-              "value": "1k"
-            },
-            {
-              "label": "2k",
-              "value": "2k"
-            },
-            {
-              "label": "4k",
-              "value": "4k"
-            }
-          ],
-          "step": 0.1
-        },
-        {
-          "key": "negative_prompt",
-          "type": "string",
-          "control": "textarea",
-          "title": "Negative Prompt",
-          "description": "Negative prompt to exclude unwanted elements",
-          "required": false,
-          "step": 0.1,
-          "maxLength": 2000
-        },
-        {
-          "key": "seed",
-          "type": "integer",
-          "control": "number",
-          "title": "Seed",
-          "description": "Random seed",
-          "required": false,
-          "step": 1
-        }
-      ],
-      "aspectRatioKey": "aspect_ratio",
-      "defaultAspectRatio": "1:1",
-      "ratios": [
-        "1:1",
-        "16:9",
-        "9:16",
-        "4:3",
-        "3:4",
-        "2:3",
-        "3:2",
-        "21:9"
-      ]
-    },
-    {
       "id": "qwen-image-edit",
       "model": "qwen/image-edit",
       "name": "Qwen Image Edit",
@@ -19330,7 +19330,7 @@
       "taskType": [
         "Image to Image"
       ],
-      "description": "Ideogram Character is the latest feature released by Ideogram AI, ensuring characters retain core features such as facial traits, proportions, and hairstyles across different scenes, artistic styles, and contexts. Whether creating characters from a single reference image or fine-tuning existing ones, Kie.ai's Ideogram Character API offers flexibility and precision through its Base, Edit, and Remix operations. ",
+      "description": "Access Ideogram Character, Character Edit, and Character Remix on Kie.ai via POST /api/v1/jobs/createTask using a single character reference image across Turbo, Balanced, and Quality speeds with WebP output.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760434830700wqw6xlbh.png",
       "schema": {
         "type": "object",
@@ -20420,7 +20420,7 @@
         "Text to Image",
         "Image to Image"
       ],
-      "description": "Google Imagen 4, developed by Google DeepMind and introduced at Google I/O 2025, is a state-of-the-art text-to-image generation model that transforms prompts into photorealistic, high-quality visuals with exceptional detail and creative versatility. Its enhanced variant, Google Imagen 4 Ultra, delivers even greater precision, speed, and resolution, making both models ideal for commercial, marketing, design, and creative applications.",
+      "description": "Google Imagen 4 is Google DeepMind's text-to-image model family for photorealistic visuals and typography rendering. On Kie.ai, you can call Imagen 4 Fast ($0.02), Imagen 4 ($0.04), and Imagen 4 Ultra ($0.06 per image) through one asynchronous API.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760435085346iwop02tf.webp",
       "schema": {
         "type": "object",
