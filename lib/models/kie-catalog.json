@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T04:52:33.273Z",
+  "generatedAt": "2026-12-05T12:43:39.571Z",
   "models": [
     {
       "id": "music-api",
@@ -7566,7 +7566,7 @@
       "taskType": [
         "Text to Speech"
       ],
-      "description": "Gemini 2.5 Pro Preview TTS is Google’s premium text-to-speech model designed for studio-quality, high-fidelity audio generation. It enables developers to create realistic AI voices with natural language instructions, expressive speech, and long-form audio capabilities.",
+      "description": "Gemini 2.5 Pro Preview TTS is Google’s premium text-to-speech model designed for production-ready, high-fidelity studio audio generation. It enables developers to create realistic AI voices with natural language instructions, expressive speech, and long-form audio capabilities.",
       "coverLink": "https://static.aiquickdraw.com/tools/example/1784268770224_M2jcs7BV.png",
       "schema": {
         "type": "object",
@@ -18759,7 +18759,7 @@
         "Text to Image",
         "Image to Image"
       ],
-      "description": "The Qwen Image API empowers creators, developers, and businesses to generate and edit photorealistic images effortlessly. Whether you're crafting intricate designs or refining existing visuals, this powerful Qwen API integrates seamlessly into your workflow, delivering multilingual text rendering and advanced editing capabilities that rival top models.",
+      "description": "Generate text-heavy posters and edit uploaded photos with Alibaba's 20B Qwen Image models on Kie.ai—using qwen/text-to-image ($0.02/megapixel) and qwen/image-to-image ($0.02/image) through a single REST endpoint.",
       "coverLink": "https://file.aiquickdraw.com/static//kie-maket/1760433599320dsgya6hv.png",
       "schema": {
         "type": "object",
